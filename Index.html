@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هدية ليك 🎁</title>
+<style>
+body{margin:0;min-height:100vh;background:#fff4ec;color:#3a2a2a;font-family:Tahoma,Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center}
+.card{background:#fff;border-radius:28px;padding:32px 22px;max-width:420px;width:100%;box-shadow:0 10px 40px rgba(0,0,0,.15)}
+.gift{font-size:96px;display:inline-block;animation:b 1.6s infinite}
+@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+h1{color:#e4572e;font-size:26px;margin:10px 0}
+p{line-height:1.9;font-size:18px}
+button{font-size:20px;font-weight:bold;background:#e4572e;color:#fff;border:0;border-radius:999px;padding:12px 32px;cursor:pointer}
+#msg{display:none}
+img{max-width:100%;border-radius:18px;margin:12px 0}
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div id="intro">
+    <div class="gift">🎁</div>
+    <h1>أهلاً يا حبيبيh1>
+    <p>في مفاجأة مستنياك جوه الهدية دي</p>
+    <button onclick="openGift()">افتح الهدية</button>
+  </div>
+
+  <div id="msg">
+    <h1> يا احلي حصلت في حياتي.❤</h1>
+    <img src="photo.jpg" alt="صورة">
+    <p>انا عارف أنك ببتكسفي.</p>
+    <p> ربنا يخليكي ليا بحبك.</p>
+    <p><b>من قلبي ❤️</b></p>
+  </div>
+
+</div>
+
+<audio id="song" src="song.mp3" loop></audio>
+
+<script>
+function openGift(){
+  document.getElementById('intro').style.display='none';
+  document.getElementById('msg').style.display='block';
+  document.getElementById('song').play();
+}
+</script>
+</body>
+</html>
